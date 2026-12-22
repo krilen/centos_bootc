@@ -1,0 +1,5 @@
+[[customizations.user]]
+name = "admin"
+groups = ["wheel"]
+key = "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIDRsCbsnRyns8hC/7g2Sc+AKJh+muc8B/lKdmNgENNJA centos-bootc-admin"
+
